@@ -17,13 +17,7 @@
   <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
     <div class="nav-inner container">
       <a href="#hero" class="nav-logo" aria-label="Auréa Dental home">
-        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
-          <path d="M10 20 Q10 12 16 12 Q22 12 22 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-          <circle cx="13" cy="17" r="1.2" fill="currentColor"/>
-          <circle cx="19" cy="17" r="1.2" fill="currentColor"/>
-          <line x1="16" y1="20" x2="16" y2="24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-        </svg>
+        <img class="logo-mark" src="favicon.svg" alt="" width="34" height="34" aria-hidden="true">
         <span class="logo-text">Auréa<span>Dental</span></span>
       </a>
       <ul class="nav-links" id="navLinks" role="list">
@@ -46,13 +40,6 @@
   <section id="hero" class="hero">
     <div class="hero-media" aria-hidden="true">
       <div class="hero-gradient"></div>
-      <svg class="hero-pattern" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="900" cy="150" r="200" stroke="rgba(201,169,98,0.08)" stroke-width="1"/>
-        <circle cx="900" cy="150" r="280" stroke="rgba(201,169,98,0.05)" stroke-width="1"/>
-        <circle cx="900" cy="150" r="360" stroke="rgba(201,169,98,0.03)" stroke-width="1"/>
-        <circle cx="200" cy="650" r="140" stroke="rgba(90,143,140,0.07)" stroke-width="1"/>
-        <circle cx="200" cy="650" r="200" stroke="rgba(90,143,140,0.04)" stroke-width="1"/>
-      </svg>
     </div>
     <div class="hero-content container">
       <div class="hero-badge">
@@ -175,6 +162,10 @@
       </div>
       <div class="services-grid">
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-general.jpg" alt="Modern dental chair and professional equipment" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1.5"/><path d="M14 30 Q24 38 34 30" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="19" cy="26" r="2" fill="currentColor"/><circle cx="29" cy="26" r="2" fill="currentColor"/><path d="M17 26 Q24 18 31 26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/></svg></div>
           <h3 class="service-title">General Dentistry</h3>
           <p class="service-desc">Comprehensive exams, professional cleanings, diagnostic imaging, and preventive care to keep your teeth and gums in lifelong health.</p>
@@ -184,8 +175,13 @@
             <li>Digital X-rays &amp; 3D CBCT imaging</li>
             <li>Fillings, gum disease treatment</li>
           </ul>
+          </div>
         </div>
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-cosmetic.jpg" alt="Bright natural smile after cosmetic treatment" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="10" y="14" width="28" height="16" rx="4" stroke="currentColor" stroke-width="1.5"/><circle cx="20" cy="22" r="5" stroke="currentColor" stroke-width="1.5"/><circle cx="32" cy="22" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M18 22L20 30L24 24L28 30L30 22" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/><line x1="18" y1="10" x2="30" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="6" x2="18" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="30" y1="6" x2="32" y2="10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
           <h3 class="service-title">Cosmetic Dentistry</h3>
           <p class="service-desc">Porcelain veneers, professional whitening, bonding, and full smile makeovers — designed to reflect your personality, not a template.</p>
@@ -195,8 +191,13 @@
             <li>Composite bonding &amp; contouring</li>
             <li>Smile design consultations</li>
           </ul>
+          </div>
         </div>
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-restorative.jpg" alt="Dental implant consultation with tooth model" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="12" y="16" width="24" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M18 16V12H30V16" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><line x1="24" y1="20" x2="24" y2="36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><line x1="16" y1="26" x2="32" y2="26" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
           <h3 class="service-title">Restorative Dentistry</h3>
           <p class="service-desc">Crowns, bridges, dentures, and dental implants that restore both function and confidence — using materials that look and feel like your own teeth.</p>
@@ -206,8 +207,13 @@
             <li>Full and partial dentures</li>
             <li>Root canal therapy</li>
           </ul>
+          </div>
         </div>
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-paediatric.jpg" alt="Happy child patient at paediatric dental visit" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="1.5"/><path d="M16 28Q24 36 32 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="20" cy="24" r="1.5" fill="currentColor"/><circle cx="28" cy="24" r="1.5" fill="currentColor"/></svg></div>
           <h3 class="service-title">Paediatric Dentistry</h3>
           <p class="service-desc">Gentle, playful care for children of all ages. We make first visits positive and build a lifetime of comfortable dental habits.</p>
@@ -217,8 +223,13 @@
             <li>Growth &amp; development monitoring</li>
             <li>Sedation options for anxious children</li>
           </ul>
+          </div>
         </div>
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-emergency.jpg" alt="Professional dental chair ready for urgent care" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M24 10 L40 20 L38 32 L24 38 L10 32 L8 20 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M24 16 L32 22 L30 28 L24 32 L18 28 L16 22 Z" stroke="currentColor" stroke-width="1" stroke-linejoin="round" fill="none"/><circle cx="24" cy="24" r="3" fill="currentColor"/></svg></div>
           <h3 class="service-title">Emergency Dentistry</h3>
           <p class="service-desc">Toothache, broken teeth, lost fillings — same-day emergency appointments for urgent dental situations when you can't wait.</p>
@@ -228,8 +239,13 @@
             <li>Broken tooth &amp; crown repair</li>
             <li>After-hours guidance line</li>
           </ul>
+          </div>
         </div>
         <div class="service-card" data-service>
+          <div class="service-card-img">
+            <img src="images/svc-invisalign.jpg" alt="Clear aligner braces for discreet teeth straightening" loading="lazy">
+          </div>
+          <div class="service-card-body">
           <div class="service-icon"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="10" y="20" width="28" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M18 20V14H24V10H30V14H34V20" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="30" cy="30" r="3" stroke="currentColor" stroke-width="1.5"/><line x1="22" y1="36" x2="38" y2="36" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></div>
           <h3 class="service-title">Invisalign &amp; Aligners</h3>
           <p class="service-desc">Straighten your teeth discreetly with custom clear aligners. We handle the full journey from 3D scan to long-term retention.</p>
@@ -239,6 +255,7 @@
             <li>Invisalign&reg; certified providers</li>
             <li>Retainers &amp; long-term monitoring</li>
           </ul>
+          </div>
         </div>
       </div>
     </div>
@@ -257,22 +274,7 @@
       <div class="team-grid">
         <div class="team-card" data-team>
           <div class="team-avatar">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="100" cy="100" r="100" fill="#E8E3DB"/>
-              <path d="M30 120 Q30 45 100 45 Q170 45 170 120 Q170 85 155 75 Q130 55 100 55 Q70 55 45 75 Q30 85 30 120Z" fill="#3D2C2C"/>
-              <ellipse cx="100" cy="130" rx="45" ry="50" fill="#F0C8A0"/>
-              <ellipse cx="82" cy="120" rx="5" ry="3" fill="#1A1D23"/>
-              <ellipse cx="118" cy="120" rx="5" ry="3" fill="#1A1D23"/>
-              <path d="M74 112 Q82 108 90 112" stroke="#3D2C2C" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M110 112 Q118 108 126 112" stroke="#3D2C2C" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M100 123 Q102 132 100 136" stroke="#D4A574" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-              <path d="M88 145 Q100 152 112 145" stroke="#A0522D" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <circle cx="82" cy="120" r="12" stroke="#8B7355" stroke-width="2" fill="none"/>
-              <circle cx="118" cy="120" r="12" stroke="#8B7355" stroke-width="2" fill="none"/>
-              <line x1="94" y1="120" x2="106" y2="120" stroke="#8B7355" stroke-width="2"/>
-              <line x1="70" y1="120" x2="62" y2="116" stroke="#8B7355" stroke-width="2" stroke-linecap="round"/>
-              <line x1="130" y1="120" x2="138" y2="116" stroke="#8B7355" stroke-width="2" stroke-linecap="round"/>
-            </svg>
+            <img src="images/team-helena.jpg" alt="Dr. Helena Morozova, founder and lead dentist at Auréa Dental" loading="lazy">
           </div>
           <div class="team-info">
             <div class="team-role-badge">Founder &amp; Lead Dentist</div>
@@ -288,18 +290,7 @@
         </div>
         <div class="team-card" data-team>
           <div class="team-avatar">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="100" cy="100" r="100" fill="#D4E8E8"/>
-              <path d="M30 130 Q30 40 100 40 Q170 40 170 110 Q170 75 155 68 Q130 52 100 52 Q70 52 45 68 Q30 75 30 130Z" fill="#1A1D23"/>
-              <ellipse cx="100" cy="132" rx="43" ry="48" fill="#E8C4A0"/>
-              <ellipse cx="82" cy="122" rx="5" ry="3" fill="#1A1D23"/>
-              <ellipse cx="118" cy="122" rx="5" ry="3" fill="#1A1D23"/>
-              <path d="M73 114 Q82 110 91 114" stroke="#1A1D23" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M109 114 Q118 110 127 114" stroke="#1A1D23" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M100 125 Q102 134 100 138" stroke="#C89870" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-              <path d="M86 148 Q100 155 114 148" stroke="#8B4513" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <line x1="100" y1="143" x2="100" y2="148" stroke="#8B4513" stroke-width="1.5"/>
-            </svg>
+            <img src="images/team-marcus.jpg" alt="Dr. Marcus Richter, implant surgeon at Auréa Dental" loading="lazy">
           </div>
           <div class="team-info">
             <div class="team-role-badge">Implant Surgeon</div>
@@ -315,18 +306,7 @@
         </div>
         <div class="team-card" data-team>
           <div class="team-avatar">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="100" cy="100" r="100" fill="#E8E3DB"/>
-              <path d="M28 130 Q28 42 100 42 Q172 42 172 120 Q172 88 158 78 Q132 56 100 56 Q68 56 42 78 Q28 88 28 130Z" fill="#6B4226"/>
-              <ellipse cx="100" cy="130" rx="44" ry="49" fill="#F0D0B0"/>
-              <ellipse cx="82" cy="121" rx="5" ry="3" fill="#1A1D23"/>
-              <ellipse cx="118" cy="121" rx="5" ry="3" fill="#1A1D23"/>
-              <path d="M73 113 Q82 109 91 113" stroke="#6B4226" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M109 113 Q118 109 127 113" stroke="#6B4226" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M100 124 Q102 133 100 137" stroke="#D4A574" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-              <path d="M88 146 Q100 153 112 146" stroke="#A0522D" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M85 144 Q100 150 115 144" fill="rgba(178,46,46,0.15)"/>
-            </svg>
+            <img src="images/team-yuki.jpg" alt="Dr. Yuki Tanaka, orthodontist and Invisalign Platinum provider at Auréa Dental" loading="lazy">
           </div>
           <div class="team-info">
             <div class="team-role-badge">Orthodontist</div>
@@ -342,17 +322,7 @@
         </div>
         <div class="team-card" data-team>
           <div class="team-avatar">
-            <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <circle cx="100" cy="100" r="100" fill="#F0ECD8"/>
-              <path d="M30 115 Q30 38 100 38 Q170 38 170 108 Q170 80 155 72 Q128 52 100 52 Q72 52 45 72 Q30 80 30 115Z" fill="#C9A062"/>
-              <ellipse cx="100" cy="130" rx="42" ry="47" fill="#F5D0B8"/>
-              <ellipse cx="83" cy="120" rx="5" ry="3" fill="#1A1D23"/>
-              <ellipse cx="117" cy="120" rx="5" ry="3" fill="#1A1D23"/>
-              <path d="M74 113 Q83 109 92 113" stroke="#C9A062" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M108 113 Q117 109 126 113" stroke="#C9A062" stroke-width="2" stroke-linecap="round" fill="none"/>
-              <path d="M100 124 Q102 133 100 137" stroke="#D49868" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-              <path d="M87 145 Q100 152 113 145" stroke="#8B4513" stroke-width="2" stroke-linecap="round" fill="none"/>
-            </svg>
+            <img src="images/team-sarah.jpg" alt="Sarah Adeyemi, licensed dental hygienist at Auréa Dental" loading="lazy">
           </div>
           <div class="team-info">
             <div class="team-role-badge">Hygienist &amp; Preventive Care</div>
@@ -366,7 +336,6 @@
             </div>
           </div>
         </div>
-      </div>
     </div>
   </section>
 
@@ -505,13 +474,7 @@
         <div class="footer-brand">
           <div class="footer-logo-text">
             <span class="fg-mark">
-              <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M10 20 Q10 12 16 12 Q22 12 22 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
-                <circle cx="13" cy="17" r="1.2" fill="currentColor"/>
-                <circle cx="19" cy="17" r="1.2" fill="currentColor"/>
-                <line x1="16" y1="20" x2="16" y2="24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+              <img src="favicon.svg" alt="Auréa Dental" width="28" height="28" aria-hidden="true">
             </span>
             Auréa Dental
           </div>

@@ -1,0 +1,12 @@
+# Generator scripts
+build_site.py
+build_html.py
+gen.py
+update_to_real_images.py
+
+# Raw image search downloads (not used in production)
+image-search/
+
+# IDE / OS
+.DS_Store
+ Thumbs.db

@@ -241,7 +241,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 .logo-mark {
   width: 34px;
   height: 34px;
-  color: var(--color-gold);
+  display: block;
   transition: transform var(--transition);
 }
 .nav-logo:hover .logo-mark { transform: rotate(-8deg) scale(1.05); }
@@ -359,7 +359,9 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   align-items: center;
   padding: 120px 0 80px;
   overflow: hidden;
-  background: linear-gradient(160deg, #FAFBFC 0%, #F5F0E8 50%, #F0F4F4 100%);
+  background:
+      linear-gradient(160deg, rgba(26,29,35,0.55) 0%, rgba(26,29,35,0.35) 60%, rgba(26,29,35,0.20) 100%),
+      url('../images/hero-clinic.jpg') center / cover no-repeat;
 }
 
 .hero-media {
@@ -395,13 +397,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   align-items: center;
   gap: 8px;
   padding: 7px 16px 7px 10px;
-  background: rgba(255,255,255,0.8);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(201,169,98,0.2);
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.20);
   border-radius: var(--radius-full);
   font-size: 0.8125rem;
   font-weight: 500;
-  color: var(--color-ink-soft);
+  color: rgba(255,255,255,0.92);
   margin-bottom: 28px;
   animation: fadeUp 0.8s ease both;
 }
@@ -426,8 +429,12 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--color-gold);
+  color: rgba(255,255,255,0.75);
   margin-bottom: 20px;
+
+  @media (max-width: 640px) {
+    color: var(--color-gold);
+  }
   animation: fadeUp 0.8s 0.1s ease both;
 }
 
@@ -437,24 +444,42 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   font-weight: 600;
   line-height: 1.05;
   letter-spacing: -0.025em;
-  color: var(--color-ink);
+  color: #FFFFFF;
   margin-bottom: 24px;
+  text-shadow: 0 2px 20px rgba(0,0,0,0.25);
   animation: fadeUp 0.8s 0.2s ease both;
+
+  @media (max-width: 640px) {
+    color: var(--color-ink);
+    text-shadow: none;
+  }
 }
 
 .hero-headline em {
   font-style: italic;
-  color: var(--color-gold);
+  color: #FFFFFF;
   font-weight: 500;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.3);
+
+  @media (max-width: 640px) {
+    color: var(--color-gold);
+    text-shadow: none;
+  }
 }
 
 .hero-body {
   font-size: 1.125rem;
-  color: var(--color-ink-soft);
+  color: rgba(255,255,255,0.85);
   max-width: 520px;
   line-height: 1.8;
   margin-bottom: 40px;
+  text-shadow: 0 1px 10px rgba(0,0,0,0.2);
   animation: fadeUp 0.8s 0.3s ease both;
+
+  @media (max-width: 640px) {
+    color: var(--color-ink-soft);
+    text-shadow: none;
+  }
 }
 
 .hero-cta {
@@ -463,6 +488,43 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   gap: 14px;
   margin-bottom: 64px;
   animation: fadeUp 0.8s 0.4s ease both;
+}
+
+.hero-cta .btn-primary {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-ink);
+}
+.hero-cta .btn-primary:hover {
+  background: #fff;
+  border-color: #fff;
+  box-shadow: 0 8px 32px rgba(201,169,98,0.5);
+}
+.hero-cta .btn-ghost {
+  color: rgba(255,255,255,0.85);
+  border-color: rgba(255,255,255,0.35);
+}
+.hero-cta .btn-ghost:hover {
+  border-color: #fff;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .hero-cta .btn-primary {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: #fff;
+  }
+  .hero-cta .btn-primary:hover {
+    background: var(--color-gold);
+    border-color: var(--color-gold);
+    color: var(--color-ink);
+  }
+  .hero-cta .btn-ghost {
+    color: var(--color-ink);
+    border-color: var(--color-border);
+  }
 }
 
 .hero-stats {
@@ -512,7 +574,7 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  color: var(--color-muted);
+  color: rgba(255,255,255,0.5);
   font-size: 0.6875rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -521,10 +583,14 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 }
 .hero-scroll-hint span { writing-mode: bt-lr; }
 
+@media (max-width: 640px) {
+  .hero-scroll-hint { display: none; }
+}
+
 .scroll-line {
   width: 1px;
   height: 40px;
-  background: linear-gradient(to bottom, var(--color-gold), transparent);
+  background: linear-gradient(to bottom, rgba(255,255,255,0.6), transparent);
   animation: scrollPulse 2s ease-in-out infinite;
 }
 
@@ -559,9 +625,35 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 }
 
 .philosophy-visual {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-xl);
+  background: url('../images/hero-clinic.jpg') center / cover no-repeat;
+}
+
+.philosophy-visual::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(26,29,35,0.50) 0%, rgba(26,29,35,0.20) 70%, transparent 100%);
+  z-index: 1;
+}
+
+.philosophy-visual::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(201,169,98,0.12) 0%, transparent 60%);
+  z-index: 1;
+}
+
+.pill-illustration {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 360px;
+  margin: 0 auto;
+  animation: float 6s ease-in-out infinite;
 }
 
 .pill-illustration svg {
@@ -654,20 +746,20 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 }
 
 .service-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
   background: var(--color-surface);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-xl);
-  padding: 32px 28px 28px;
-  transition: all var(--transition);
-  position: relative;
-  overflow: hidden;
+  transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
 }
 .service-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
+  top: 0; left: 0; right: 0;
   height: 3px;
   background: var(--color-gold);
   transform: scaleX(0);
@@ -675,31 +767,69 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
   transition: transform var(--transition);
 }
 .service-card:hover {
-  border-color: var(--color-gold-light);
-  box-shadow: var(--shadow-md);
   transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: transparent;
 }
 .service-card:hover::before { transform: scaleX(1); }
 
+.service-card-img {
+  position: relative;
+  width: 100%;
+  height: 160px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.service-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.55s ease;
+}
+.service-card:hover .service-card-img img {
+  transform: scale(1.07);
+}
+.service-card-img::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(255,255,255,0.94) 0%, rgba(255,255,255,0.4) 55%, transparent 100%);
+  z-index: 1;
+}
+.service-card:hover .service-card-img::after {
+  background: linear-gradient(to top, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.5) 60%, transparent 100%);
+}
+
+.service-card-body {
+  padding: 22px 22px 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
 .service-icon {
-  width: 52px;
-  height: 52px;
+  width: 42px;
+  height: 42px;
   color: var(--color-gold);
-  margin-bottom: 24px;
+  margin-bottom: 12px;
   display: flex;
   align-items: center;
   justify-content: center;
   background: var(--color-sand);
   border-radius: var(--radius-lg);
-  transition: background var(--transition), transform var(--transition);
+  flex-shrink: 0;
+  transition: background var(--transition), transform var(--transition), color var(--transition);
 }
 .service-card:hover .service-icon {
   background: var(--color-gold-light);
   transform: scale(1.05);
+  color: var(--color-ink);
 }
-.service-icon svg { width: 26px; height: 26px; }
+.service-icon svg { width: 21px; height: 21px; }
 
 .service-title {
+
   font-family: var(--font-display);
   font-size: 1.3125rem;
   font-weight: 600;
@@ -777,20 +907,21 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 
 .team-avatar {
   width: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4/5;
   border-radius: var(--radius-lg);
   overflow: hidden;
   margin-bottom: 20px;
   background: var(--color-sand);
 }
-.team-avatar svg {
+.team-avatar img {
   width: 100%;
   height: 100%;
+  object-fit: cover;
   display: block;
-  transition: transform 0.4s ease;
+  transition: transform 0.5s ease;
 }
-.team-card:hover .team-avatar svg {
-  transform: scale(1.04);
+.team-card:hover .team-avatar img {
+  transform: scale(1.05);
 }
 
 .team-role-badge {
@@ -1167,11 +1298,15 @@ button { font: inherit; cursor: pointer; border: none; background: none; }
 }
 
 .footer-logo-text .fg-mark {
-  color: var(--color-gold);
   display: flex;
   align-items: center;
 }
-.footer-logo-text .fg-mark svg { width: 28px; height: 28px; }
+.footer-logo-text .fg-mark img {
+  width: 28px;
+  height: 28px;
+  display: block;
+  color: var(--color-gold);
+}
 
 .footer-col h5 {
   font-size: 0.75rem;
